@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buffet Restaurant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">BUFFET</div>
+    <div class="menu-toggle">☰</div>
+
+    <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+  <section class="hero">
+   <video autoplay muted loop playsinline class="hero-video">
+        <source src="videos/restaurant.mp4" type="video/mp4">
+    </video>
+<div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1><span class="gold">BUFFET</span></h1>
+        <p>Food Lovers Kitchen.</p>
+        <a href="menu.html" class="btn">View Menu</a>
+    </div>
+</section>
+
+<section class="section light">
+    <h2>Welcome to Buffet</h2>
+    <p>Inspired by the vibrant spirit of <span class="gold">Kasi</span>, our buffet blends rich
+township tradition with a refined dining atmosphere. We honour the
+flavours we grew up with, elevating them into a premium experience
+that feels both familiar and extraordinary.</p>
+</section>
+  </main>
+  
+<footer>
+
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h3>Operating Hours</h3>
+      <p><i class="fa-regular fa-clock"></i> Open 24 Hours</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Location</h3>
+      <p>
+<i class="fa-solid fa-location-dot"></i> 
+<a href="https://www.google.com/maps/search/?api=1&query=Vala+Street+Phomolong+Tembisa" target="_blank">
+2473 Vala Street, Phomolong, Tembisa, Gauteng, 1632
+</a>
+</p>
+    </div>
+
+<div class="footer-col">
+    <h3>Quick Links</h3>
+    <p><a href="index.html">Home</a></p>
+    <p><a href="menu.html">Menu</a></p>
+    <p><a href="gallery.html">Gallery</a></p>
+    <p><a href="contact.html">Contact</a></p>
+</div>
+
+<div class="footer-col">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+
+    <a href="https://www.facebook.com/kaybuffet" target="_blank">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.instagram.com/buffet__official" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+  </div>
+</div>
+
+<div class="footer-bottom">
+    <p>© <span id="year"></span> <span class="gold"> Buffet </span> | Designed by Kefilwe Makoro.</p>
+  </div>
+
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="js/script.js"></script>
+
+<a href="https://wa.me/27732169313" class="whatsapp-float" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+</body>
+  </html>
